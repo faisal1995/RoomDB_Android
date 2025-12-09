@@ -1,0 +1,37 @@
+[
+  {
+    "studentId": "S001",
+    "name": "Alice Johnson",
+    "quiz1": 15,
+    "midterm": 25,
+    "finalExam": 50
+  },
+  {
+    "studentId": "S002",
+    "name": "Bob Smith",
+    "quiz1": 18,
+    "midterm": 28,
+    "finalExam": 45
+  },
+  {
+    "studentId": "S003",
+    "name": "Charlie Brown",
+    "quiz1": 12,
+    "midterm": 20,
+    "finalExam": 40
+  },
+  {
+    "studentId": "S004",
+    "name": "David Wilson",
+    "quiz1": 20,
+    "midterm": 30,
+    "finalExam": 48
+  },
+  {
+    "studentId": "S005",
+    "name": "Eva Davis",
+    "quiz1": 16,
+    "midterm": 24,
+    "finalExam": 42
+  }
+]
